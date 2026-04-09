@@ -1,0 +1,34 @@
+# Dossiers PyCharm / IDE
+.idea/
+.vscode/
+
+# Caches Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# Dossiers systèmes ou compilés
+include/
+lib/
+lib64/
+share/
+scripts/
+bin/
+man/
+
+# Fichiers spécifiques à Windows / macOS
+Thumbs.db
+.DS_Store
+
+# Si tu utilises des notebooks Jupyter
+.ipynb_checkpoints/
+
+# Autres artefacts possibles
+*.egg-info/
+dist/
+build/
